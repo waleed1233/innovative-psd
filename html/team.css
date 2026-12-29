@@ -1,0 +1,163 @@
+body{
+    background-color: #deb096;
+}
+.nav-bar .nav-link{
+    color: white;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-right: 1.2rem;
+    letter-spacing: 0.04em;
+}
+.navbar-nav .nav-link:hover,.navbar-nav .nav-link:focus{
+    color: rgb(215, 93, 11);
+}
+.btn-contact {
+      background-color: #ff5b5b;
+      color: rgb(195, 20, 20);
+      font-weight: 600;
+      border-radius: 0.35rem;
+      padding: 0.45rem 1.25rem;
+      font-size: 0.9rem;
+      letter-spacing: 0.07em;
+    }
+    .btn-contact:hover {
+      background-color: #e54e4e;
+      color: orange;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: white;
+      letter-spacing: 0.1em;
+    }
+    .logo .circle {
+      color: #ff5b5b;
+      font-weight: 900;
+      font-size: 1.7rem;
+    }
+.team {
+      padding: 4rem 2rem 6rem;
+      text-align: center;
+    }
+    .team h2 {
+      font-weight: 900;
+      font-size: 2.8rem;
+      margin-bottom: 0.25rem;
+    }
+    .team h2 .text-highlight {
+      color: #ff5b5b;
+    }
+    .team-cards {
+      max-width: 960px;
+      margin: 2.5rem auto 0;
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+    
+    }
+    .team-card {
+      box-shadow: 0 4px 16px rgb(0 0 0 / 0.08);
+      border-radius: 0.5rem;
+      padding: 1.5rem 1.25rem 2rem;
+      max-width: 220px;
+      background: white;
+      text-align: center;
+      transition: box-shadow 0.3s ease;
+      cursor: default;
+      align-items: center;
+    }
+    .team-card:hover {
+      box-shadow: 0 10px 34px rgb(0 0 0 / 0.15);
+    }
+    .team-photo {
+      width: 130px;
+      height: 130px;
+      margin: 0 auto 1rem;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 0 15px rgba(255, 91, 91, 0.3);
+      border: 3px solid #ff5b5b;
+    }
+    .team-name {
+      font-weight: 700;
+      font-size: 1.15rem;
+      margin-bottom: 0.2rem;
+      color: #333;
+    }
+    .team-role {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #666;
+      margin-bottom: 0.8rem;
+    }
+     .team-social a {
+      color: #ff5b5b;
+      margin: 0 8px;
+      font-size: 1.1rem;
+      transition: color 0.25s ease;
+    }
+    .team-social a:hover {
+      color: #e54e4e;
+    }
+     footer {
+      background-color: #222;
+      color: #bbb;
+      padding: 3rem 2rem 2rem;
+      font-size: 0.85rem;
+      text-align: center;
+      letter-spacing: 0.05em;
+      position: relative;
+      z-index: 5;
+    }
+    footer .footer-logo {
+      font-weight: 900;
+      font-size: 1.75rem;
+      color: white;
+      margin-bottom: 1rem;
+      letter-spacing: 0.15em;
+    }
+    footer .footer-logo .circle {
+      color: #ff5b5b;
+    }
+    footer p {
+      max-width: 500px;
+      margin: 0 auto 1.4rem;
+      color: #bbb;
+      line-height: 1.4;
+    }
+    footer .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 2.2rem;
+      margin-bottom: 1.7rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: #888;
+      cursor: pointer;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      user-select: none;
+    }
+    footer .footer-links:hover {
+      color: #ff5b5b;
+    }
+    footer .social-links {
+      margin-top: 1rem;
+      font-size: 1.15rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+    footer .social-links a {
+      color: #bbb;
+      transition: color 0.3s ease;
+    }
+    footer .social-links a:hover {
+      color: #ff5b5b;
+    }
+    footer small.copyright {
+      display: block;
+      margin-top: 1rem;
+      color: #555;
+    }

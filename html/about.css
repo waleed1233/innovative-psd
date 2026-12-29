@@ -1,0 +1,213 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.nav-bar .nav-link{
+    color: white;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-right: 1.2rem;
+    letter-spacing: 0.04em;
+}
+.navbar-nav .nav-link:hover,.navbar-nav .nav-link:focus{
+    color: rgb(215, 93, 11);
+}
+.btn-contact {
+      background-color: #ff5b5b;
+      color: rgb(195, 20, 20);
+      font-weight: 600;
+      border-radius: 0.35rem;
+      padding: 0.45rem 1.25rem;
+      font-size: 0.9rem;
+      letter-spacing: 0.07em;
+    }
+    .btn-contact:hover {
+      background-color: #e54e4e;
+      color: orange;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: white;
+      letter-spacing: 0.1em;
+    }
+    .logo .circle {
+      color: #ff5b5b;
+      font-weight: 900;
+      font-size: 1.7rem;
+    }
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: #343232;
+  background-color: #f8f9fa;
+}
+.hero-section {
+  background: rgb(122, 117, 117);
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero-section p {
+  font-size: 1.2rem;
+}
+
+
+.company-info {
+  padding: 60px 20px;
+  background-color: #ffffff;
+}
+
+.company-info .container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.company-info h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.company-info p {
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  text-align: center;
+}
+
+.value-box {
+  background: #f1f1f1;
+  padding: 30px 20px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.value-box:hover {
+  transform: translateY(-5px);
+}
+
+.value-box i {
+  font-size: 2.5rem;
+  color: #007BFF;
+  margin-bottom: 15px;
+}
+
+
+.team-section {
+  padding: 60px 20px;
+  background-color: #f0f4f8;
+}
+
+.team-section .container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+.team-section h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.team-card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.team-card:hover {
+  transform: scale(1.05);
+}
+
+.team-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+ footer {
+      background-color: #222;
+      color: #bbb;
+      padding: 3rem 2rem 2rem;
+      font-size: 0.85rem;
+      text-align: center;
+      letter-spacing: 0.05em;
+      position: relative;
+      z-index: 5;
+    }
+    footer .footer-logo {
+      font-weight: 900;
+      font-size: 1.75rem;
+      color: white;
+      margin-bottom: 1rem;
+      letter-spacing: 0.15em;
+    }
+    footer .footer-logo .circle {
+      color: #ff5b5b;
+    }
+    footer p {
+      max-width: 500px;
+      margin: 0 auto 1.4rem;
+      color: #bbb;
+      line-height: 1.4;
+    }
+    footer .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 2.2rem;
+      margin-bottom: 1.7rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: #888;
+      cursor: pointer;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      user-select: none;
+    }
+    footer .footer-links:hover {
+      color: #ff5b5b;
+    }
+    footer .social-links {
+      margin-top: 1rem;
+      font-size: 1.15rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+    footer .social-links a {
+      color: #bbb;
+      transition: color 0.3s ease;
+    }
+    footer .social-links a:hover {
+      color: #ff5b5b;
+    }
+    footer small.copyright {
+      display: block;
+      margin-top: 1rem;
+      color: #555;
+    }

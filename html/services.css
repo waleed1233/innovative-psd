@@ -1,0 +1,266 @@
+body{
+  height: 100%;
+  margin: 0;
+}
+.nav-bar .nav-link{
+    color: white;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-right: 1.2rem;
+    letter-spacing: 0.04em;
+}
+.navbar-nav .nav-link:hover,.navbar-nav .nav-link:focus{
+    color: rgb(215, 93, 11);
+}
+.btn-contact {
+      background-color: #ff5b5b;
+      color: rgb(195, 20, 20);
+      font-weight: 600;
+      border-radius: 0.35rem;
+      padding: 0.45rem 1.25rem;
+      font-size: 0.9rem;
+      letter-spacing: 0.07em;
+    }
+    .btn-contact:hover {
+      background-color: #e54e4e;
+      color: orange;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: white;
+      letter-spacing: 0.1em;
+    }
+    .logo .circle {
+      color: #ff5b5b;
+      font-weight: 900;
+      font-size: 1.7rem;
+    }
+ .our-services {
+      padding: 4rem 2rem;
+    }
+    .our-services h2 {
+      font-weight: 900;
+      font-size: 2.8rem;
+      margin-bottom: 2rem;
+    }
+    .our-services h2 .text-highlight {
+      color: #ff5b5b;
+    }
+    .btn-view-more {
+      background-color: #ff5b5b;
+      color: white;
+      font-weight: 600;
+      padding: 0.55rem 1.75rem;
+      border-radius: 0.35rem;
+      font-size: 1rem;
+      box-shadow: 0 0 15px rgba(255, 91, 91, 0.44);
+      border: none;
+      transition: background-color 0.3s ease;
+    }
+    .btn-view-more:hover {
+      background-color: #e54e4e;
+      color: white;
+    }
+    .service-card {
+      background: #f8f9fa;
+      border-radius: 0.5rem;
+      padding: 2rem 1.5rem 1.75rem;
+      text-align: center;
+      box-shadow: 0 2px 9px rgb(0 0 0 / 0.05);
+      margin-bottom: 2rem;
+      transition: transform 0.3s ease;
+      cursor: default;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 18px rgb(0 0 0 / 0.1);
+    }
+    .service-icon {
+      display: inline-block;
+      background-color: #ff5b5b;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+      color: white;
+      font-size: 1.8rem;
+      padding: 13px 0 0 0;
+      transition: background-color 0.3s ease;
+    }
+    .service-title {
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+    .service-desc {
+      font-size: 0.95rem;
+      color: #666;
+      line-height: 1.3;
+      min-height: 58px;
+    }
+     footer {
+      background-color: #222;
+      color: #bbb;
+      padding: 3rem 2rem 2rem;
+      font-size: 0.85rem;
+      text-align: center;
+      letter-spacing: 0.05em;
+      position: relative;
+      z-index: 5;
+    }
+    footer .footer-logo {
+      font-weight: 900;
+      font-size: 1.75rem;
+      color: white;
+      margin-bottom: 1rem;
+      letter-spacing: 0.15em;
+    }
+    footer .footer-logo .circle {
+      color: #ff5b5b;
+    }
+    footer p {
+      max-width: 500px;
+      margin: 0 auto 1.4rem;
+      color: #bbb;
+      line-height: 1.4;
+    }
+    footer .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 2.2rem;
+      margin-bottom: 1.7rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: #888;
+      cursor: pointer;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      user-select: none;
+    }
+    footer .footer-links:hover {
+      color: #ff5b5b;
+    }
+    footer .social-links {
+      margin-top: 1rem;
+      font-size: 1.15rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+    footer .social-links a {
+      color: #bbb;
+      transition: color 0.3s ease;
+    }
+    footer .social-links a:hover {
+      color: #ff5b5b;
+    }
+    footer small.copyright {
+      display: block;
+      margin-top: 1rem;
+      color: #555;
+    }
+    /* Navbar animations */
+.nav-bar .nav-link {
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+.nav-bar .nav-link:hover {
+    transform: translateY(-2px);
+}
+
+/* Logo animation */
+.logo {
+    transition: transform 0.3s ease;
+}
+.logo:hover {
+    transform: scale(1.05);
+}
+.logo .circle {
+    display: inline-block;
+    transition: transform 0.5s ease;
+}
+.logo:hover .circle {
+    transform: rotate(360deg);
+}
+
+/* Button animations */
+.btn-contact, .btn-view-more {
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+    overflow: hidden;
+}
+.btn-contact:hover, .btn-view-more:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Service card icon animation */
+.service-icon {
+    transition: all 0.3s ease, transform 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+.service-card:hover .service-icon {
+    transform: scale(1.1) rotate(10deg);
+    background-color: #e54e4e;
+}
+
+/* Section header animation */
+.our-services h2 {
+    animation: fadeInUp 0.8s ease;
+}
+
+/* Footer animations */
+footer .footer-links a {
+    position: relative;
+    transition: color 0.3s ease;
+}
+footer .footer-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #ff5b5b;
+    transition: width 0.3s ease;
+}
+footer .footer-links a:hover::after {
+    width: 100%;
+}
+
+/* Keyframes */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Add a subtle pulse animation to call-to-action buttons */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 91, 91, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(255, 91, 91, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 91, 91, 0);
+    }
+}
+
+.btn-view-more {
+    animation: pulse 2s infinite;
+}
+
+/* Social icons animation */
+footer .social-links a {
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+footer .social-links a:hover {
+    transform: translateY(-3px) scale(1.1);
+}

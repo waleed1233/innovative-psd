@@ -1,0 +1,230 @@
+.nav-bar .nav-link{
+    color: white;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-right: 1.2rem;
+    letter-spacing: 0.04em;
+}
+.navbar-nav .nav-link:hover,.navbar-nav .nav-link:focus{
+    color: rgb(215, 93, 11);
+}
+.btn-contact {
+      background-color: #ff5b5b;
+      color: rgb(195, 20, 20);
+      font-weight: 600;
+      border-radius: 0.35rem;
+      padding: 0.45rem 1.25rem;
+      font-size: 0.9rem;
+      letter-spacing: 0.07em;
+    }
+    .btn-contact:hover {
+      background-color: #e54e4e;
+      color: orange;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: white;
+      letter-spacing: 0.1em;
+    }
+    .logo .circle {
+      color: #ff5b5b;
+      font-weight: 900;
+      font-size: 1.7rem;
+    }
+     body {
+      background: #f0f2f5;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .contact-form {
+      max-width: 700px;
+      background: #fff;
+      padding: 40px;
+      margin: 50px auto;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-floating i {
+      position: absolute;
+      top: 18px;
+      left: 15px;
+      color: #6c757d;
+    }
+
+    .form-floating input,
+    .form-floating textarea {
+      padding-left: 40px;
+    }
+
+    .form-control:focus {
+      border-color: #0d6efd;
+      box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+    }
+
+    .btn-submit {
+      width: 100%;
+      padding: 12px;
+      font-weight: bold;
+      border-radius: 8px;
+    }
+
+    .toast-container {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 9999;
+      
+    }
+     footer {
+      background-color: #222;
+      color: #bbb;
+      padding: 3rem 2rem 2rem;
+      font-size: 0.85rem;
+      text-align: center;
+      letter-spacing: 0.05em;
+      position: relative;
+      z-index: 5;
+    }
+    footer .footer-logo {
+      font-weight: 900;
+      font-size: 1.75rem;
+      color: white;
+      margin-bottom: 1rem;
+      letter-spacing: 0.15em;
+    }
+    footer .footer-logo .circle {
+      color: #ff5b5b;
+    }
+    footer p {
+      max-width: 500px;
+      margin: 0 auto 1.4rem;
+      color: #bbb;
+      line-height: 1.4;
+    }
+    footer .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 2.2rem;
+      margin-bottom: 1.7rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: #888;
+      cursor: pointer;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      user-select: none;
+    }
+    footer .footer-links:hover {
+      color: #ff5b5b;
+    }
+    footer .social-links {
+      margin-top: 1rem;
+      font-size: 1.15rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+    footer .social-links a {
+      color: #bbb;
+      transition: color 0.3s ease;
+    }
+    footer .social-links a:hover {
+      color: #ff5b5b;
+    }
+    footer small.copyright {
+      display: block;
+      margin-top: 1rem;
+      color: #555;
+    }
+    /* Logo animation */
+.logo {
+    animation: fadeInDown 0.8s ease both;
+}
+
+/* Navigation link animations */
+.nav-bar .nav-link {
+    position: relative;
+    transition: all 0.3s ease;
+}
+.nav-bar .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: rgb(215, 93, 11);
+    transition: width 0.3s ease;
+}
+.nav-bar .nav-link:hover::after {
+    width: 100%;
+}
+
+/* Button animation */
+.btn-contact {
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    transform: translateY(0);
+}
+.btn-contact:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Form input animations */
+.form-floating input, 
+.form-floating textarea {
+    transition: all 0.3s ease;
+}
+.form-floating input:focus, 
+.form-floating textarea:focus {
+    transform: translateY(-2px);
+}
+
+/* Toast animation */
+.toast-container {
+    animation: slideInUp 0.5s ease both;
+}
+
+/* Footer animations */
+footer .footer-links a {
+    position: relative;
+    transition: color 0.3s ease;
+}
+footer .footer-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: #ff5b5b;
+    transition: width 0.3s ease;
+}
+footer .footer-links a:hover::after {
+    width: 100%;
+}
+
+/* Keyframes */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

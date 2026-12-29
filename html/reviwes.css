@@ -1,0 +1,275 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.nav-bar .nav-link{
+    color: white;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-right: 1.2rem;
+    letter-spacing: 0.04em;
+}
+.navbar-nav .nav-link:hover,.navbar-nav .nav-link:focus{
+    color: rgb(215, 93, 11);
+}
+.btn-contact {
+      background-color: #ff5b5b;
+      color: rgb(195, 20, 20);
+      font-weight: 600;
+      border-radius: 0.35rem;
+      padding: 0.45rem 1.25rem;
+      font-size: 0.9rem;
+      letter-spacing: 0.07em;
+    }
+    .btn-contact:hover {
+      background-color: #e54e4e;
+      color: orange;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: white;
+      letter-spacing: 0.1em;
+    }
+    .logo .circle {
+      color: #ff5b5b;
+      font-weight: 900;
+      font-size: 1.7rem;
+    }
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #f0e8e8;
+  background-color:#faf2f2;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Reviews Section */
+.reviews-section {
+  background-color: #faf7f7;
+  padding: 40px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+/* Headings */
+h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2em;
+}
+
+.subheading {
+  text-align: center;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* Reviews Wrapper */
+.reviews-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Review Card */
+.review-card {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Client Info */
+.client-info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.client-info img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+
+.client-info h3 {
+  font-size: 1.2em;
+  margin-bottom: 5px;
+}
+
+.client-info p {
+  color: #555;
+  font-size: 0.9em;
+}
+
+/* Review Text */
+.review-text {
+  font-size: 1em;
+  line-height: 1.5;
+  color: #444;
+}
+ footer {
+      background-color: #222;
+      color: #bbb;
+      padding: 3rem 2rem 2rem;
+      font-size: 0.85rem;
+      text-align: center;
+      letter-spacing: 0.05em;
+      position: relative;
+      z-index: 5;
+    }
+    footer .footer-logo {
+      font-weight: 900;
+      font-size: 1.75rem;
+      color: white;
+      margin-bottom: 1rem;
+      letter-spacing: 0.15em;
+    }
+    footer .footer-logo .circle {
+      color: #ff5b5b;
+    }
+    footer p {
+      max-width: 500px;
+      margin: 0 auto 1.4rem;
+      color: #bbb;
+      line-height: 1.4;
+    }
+    footer .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 2.2rem;
+      margin-bottom: 1.7rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: #888;
+      cursor: pointer;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      user-select: none;
+    }
+    footer .footer-links:hover {
+      color: #ff5b5b;
+    }
+    footer .social-links {
+      margin-top: 1rem;
+      font-size: 1.15rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+    footer .social-links a {
+      color: #bbb;
+      transition: color 0.3s ease;
+    }
+    footer .social-links a:hover {
+      color: #ff5b5b;
+    }
+    footer small.copyright {
+      display: block;
+      margin-top: 1rem;
+      color: #555;
+    }
+    /* Navbar link animation */
+.nav-bar .nav-link {
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+.nav-bar .nav-link:hover {
+    transform: translateY(-2px);
+}
+
+/* Button animation */
+.btn-contact {
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.btn-contact:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 91, 91, 0.3);
+}
+.btn-contact:active {
+    transform: translateY(0);
+}
+
+/* Logo animation */
+.logo {
+    transition: transform 0.3s ease;
+}
+.logo:hover {
+    transform: scale(1.05);
+}
+
+/* Step card animation */
+.step-card {
+    animation: fadeInUp 0.6s ease forwards;
+}
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Footer link animation */
+footer .footer-links a {
+    position: relative;
+    transition: color 0.3s ease;
+}
+footer .footer-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #ff5b5b;
+    transition: width 0.3s ease;
+}
+footer .footer-links a:hover::after {
+    width: 100%;
+}
+
+/* Social icons animation */
+footer .social-links a {
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+footer .social-links a:hover {
+    transform: translateY(-3px) scale(1.1);
+}
+
+/* Pulse animation for call-to-action elements */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+.btn-contact.pulse {
+    animation: pulse 2s infinite;
+}
